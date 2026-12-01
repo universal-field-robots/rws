@@ -1,0 +1,9 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "components": [
+    {"type": "library", "bom-ref": "nlohmann_json@3.11.2", "name": "nlohmann_json", "version": "3.11.2", "purl": "pkg:github/nlohmann/json@v3.11.2", "description": "FetchContent URL in CMakeLists.txt (json.tar.xz, header only, compiled into rws)"},
+    {"type": "library", "bom-ref": "asio@1.24.0", "name": "asio", "version": "1.24.0", "purl": "pkg:github/chriskohlhoff/asio@asio-1-24-0", "description": "FetchContent GIT_TAG asio-1-24-0 (standalone, header only, compiled into rws)"},
+    {"type": "library", "bom-ref": "websocketpp@0.8.2", "name": "websocketpp", "version": "0.8.2", "purl": "pkg:github/zaphoyd/websocketpp@0.8.2", "description": "FetchContent GIT_TAG 0.8.2 (header only, compiled into rws)"}
+  ]
+}
